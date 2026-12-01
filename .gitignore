@@ -170,3 +170,7 @@ $RECYCLE.BIN/
 # scripts/
 # sfdx-project.json
 # .forceignore
+
+# Local AI context
+AGENTS.md
+PROJECT_CONTEXT.md
